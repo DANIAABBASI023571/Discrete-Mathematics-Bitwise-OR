@@ -1,0 +1,4 @@
+Channel,Image A Decimal,Image A Binary,Image B Decimal,Image B Binary,OR Result Binary,OR Result Decimal
+Red,108,01101100,6,00000110,01101110,110
+Green,71,01000111,122,01111010,01111111,127
+Blue,164,10100100,123,01111011,11111111,255
